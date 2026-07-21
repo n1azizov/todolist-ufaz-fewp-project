@@ -77,7 +77,7 @@ No installation, server, or dependencies are required.
 ## 🧑‍💻 Author
 **Nadir Azizov**<br>
 n.azizov@ufaz.az<br>
-nadirabulfazazizov@gmail.com<br>
+itsnadirazizov@gmail.com<br>
 UFAZ — FEWP Project (2025)<br>
 
 ---
