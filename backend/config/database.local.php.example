@@ -1,0 +1,7 @@
+<?php
+declare(strict_types=1);
+
+// Copy this file to database.local.php on the server and set the actual password.
+return [
+    'password' => 'SET_YOUR_DATABASE_PASSWORD',
+];

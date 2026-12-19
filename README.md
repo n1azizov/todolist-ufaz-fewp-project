@@ -1,85 +1,32 @@
-# 📌 To-Do List Web Application  
-A modern, fully client-side task management system featuring task creation, filtering, sorting, subtasks, color tagging, and persistent storage using `localStorage`.
+# UFAZ BEWP 2026 — Back-End Task Manager
 
----
+A PHP and MySQL task manager project. The original HTML prototype remains at the repository root; the deployable PHP application is in [backend/](backend/).
 
-## 🚀 Features
+## Backend application
 
-### **Task Creation Page**
-- Create tasks with:
-  - Title, description, due date  
-  - Priority, status, category  
-  - Optional color tag  
-  - Optional subtasks (one per line)
-- Auto-generated task IDs
-- Subtask ID generation based on parent task
-- Clean, responsive UI with real-time validation
-- **Toast notification** confirming successful task creation
+The backend preserves the task creation and summary experience while adding database-backed task management. It uses PHP 8, MySQLi, HTML/CSS, and vanilla JavaScript.
 
-### **Task Summary Page**
-- Dynamic task table with:
-  - Category, priority badges, status pills  
-  - Color indicators (🔴 🟢 🔵 🟡)  
-  - Subtask count  
-  - Created and due dates
-- Interactive features:
-  - Expand/collapse subtasks by clicking on a row  
-  - Update task status using action buttons  
-  - Filter tasks by status, priority, date range  
-  - Sort tasks by due/creation date (ascending/descending)  
-  - Delete tasks with confirmation
-- Automatic task status update when all subtasks are completed
-- Safe handling of corrupted storage and validation checks
+- Create, edit, archive, restore, and permanently delete tasks.
+- Manage task priority, status, category, named colors, reusable tags, and subtasks.
+- Search task titles, descriptions, and tags; filter, sort, and view summaries.
+- Use dd/mm/yyyy dates in the interface while storing MySQL DATE values.
+- Validate inputs on the server, escape output, use prepared statements, sessions, and CSRF protection.
+- Save subtask checkboxes without refreshing the summary page.
+- Keep the responsive task form and task summary visually consistent.
 
----
+See [backend/README.md](backend/README.md) for deployment, database configuration, and the project structure. The Moodle technical description is in [backend/TECHNICAL-REPORT.txt](backend/TECHNICAL-REPORT.txt).
 
-## 🛠️ Technical Highlights
-- Fully client-side — **no backend required**
-- Reliable data persistence using `localStorage`
-- Structured JSON task model with validation
-- Modular, readable logic for rendering and updates
-- Responsive UI for desktop and mobile
-- Separation of concerns between data logic, UI logic, and styling
-- Defensive coding: safe date handling, event propagation control, and error tolerance
+## Run locally
 
----
+1. Place the contents of `backend/` in a PHP-enabled web directory.
+2. Copy `backend/config/database.local.php.example` to `backend/config/database.local.php` and set your own database settings.
+3. Import or migrate only when required by your existing schema. `backend/database/schema.sql` is a DDL reference without task records; do not import it over an existing database.
+4. Open `index.php` through a PHP web server.
 
-## 📁 **Project Structure**
+The private `config/database.local.php` file and database credentials are excluded from Git. The hosted project is [nadirazizov.alwaysdata.net/backend/todolist](https://nadirazizov.alwaysdata.net/backend/todolist/).
 
-```
-│── index.html # New task creation page
-│── task-summary.html # Task dashboard / manager
-│── README.md # Project documentation
-```
+## Original frontend
 
+The root `index.html` and `task-summary.html` files are retained as the earlier static frontend. The current PHP implementation is in `backend/`.
 
----
-
-## 🔧 How to Run
-1. Open `index.html` in any modern browser  
-2. Fill out and save a task  
-3. Click **"View task summary"** to open the management page  
-4. Filter, sort, update status, and expand subtasks interactively  
-
-No installation, server, or dependencies are required.
-
----
-
-## 📚 Future Improvements (Do not wait for them)
-- Task export/import (JSON)
-- Editable subtasks
-- Dark mode
-- Search bar
-- Drag-and-drop ordering
-
----
-
-## 🧑‍💻 Author
-**Nadir Azizov**<br>
-n.azizov@ufaz.az<br>
-itsnadirazizov@gmail.com<br>
-UFAZ — FEWP Project (2025)<br>
-
----
-
-This project is free to use for learning and academic purposes.
+**Author:** Nadir Azizov · UFAZ BEWP Project · 2026

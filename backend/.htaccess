@@ -1,0 +1,5 @@
+Options -Indexes
+DirectoryIndex index.php
+<FilesMatch "^(README.*|TECHNICAL-REPORT\.txt|.*\.sql|\.env.*)$">
+  Require all denied
+</FilesMatch>
