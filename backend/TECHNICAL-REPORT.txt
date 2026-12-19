@@ -3,19 +3,14 @@ Hosted application: https://nadirazizov.alwaysdata.net/backend/todolist/
 GitHub repository: https://github.com/n1azizov/todolist-ufaz-fewp-project/tree/main/backend
 Archive to upload: TO-SUBMIT.zip
 
-Technical description (15 lines):
-1. The application uses plain PHP 8, MySQLi, HTML5, CSS Grid/Flexbox and vanilla JavaScript without a PHP or front-end framework.
-2. The task form and summary keep the original project structure and share a responsive sage-green visual theme.
-3. PHP classes model tasks, subtasks, tags and lookup values for categories, priorities, statuses and colors.
-4. A service layer enforces task business rules, while a repository layer separates SQL persistence from presentation.
-5. MySQLi prepared statements bind user values, and transactions keep task, tag, color and subtask writes consistent.
-6. Server-side validation checks required titles, dd/mm/yyyy dates, lookup IDs, custom colors, tags and subtasks.
-7. Output is escaped, sessions use HttpOnly and SameSite cookies, and state-changing POST forms use CSRF tokens.
-8. The relational schema links tasks to categories, priorities, statuses and colors and models task/tag as many-to-many.
-9. Users can create, read, edit, archive, restore and permanently delete tasks; archived tasks remain in the Trash view.
-10. The summary searches task titles, descriptions and tags and filters by status, priority, category and due-date range.
-11. PHP performs filtering, sorting and summary calculations; charts render from server-generated values.
-12. Task rows expand to show their creation date and subtasks; subtask changes save asynchronously without page reloads.
-13. Task colors tint summary rows, and users can add named colors and reusable tags from the form.
-14. The summary becomes readable task cards on narrow screens and its controls remain keyboard accessible.
-15. Database settings stay in a server-only configuration file excluded from GitHub and the submission archive.
+Technical description:
+1. The application uses PHP 8, MySQLi, HTML5, responsive CSS and vanilla JavaScript.
+2. The original task form and summary are preserved and share one responsive design.
+3. Object-oriented classes represent tasks, subtasks, tags and lookup options.
+4. A service layer enforces business rules, separate from the SQL repository layer.
+5. CRUD supports creating, reading, editing, archiving, restoring and permanent removal.
+6. Server validation checks titles, dd/mm/yyyy dates, lookup values, colors, tags and subtasks.
+7. Prepared statements, transactions, CSRF tokens and escaped output protect requests and pages.
+8. Tasks use categories, five priorities, statuses and colors; task tags form a many-to-many relation.
+9. The summary supports search, filters, sorting, status updates and task reports.
+10. Subtasks save asynchronously; expanded rows show task details and colored task rows.
